@@ -130,6 +130,3 @@ SELECT nome_conta, curtidas
 FROM dados_usuarios
 ORDER BY curtidas DESC
 LIMIT 3;
-
-
-ARRUME O CODIGO FIZ ELE NO https://sqliteonline.com/  NO MARIA DB 
